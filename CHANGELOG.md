@@ -4,7 +4,11 @@ All notable changes to the "tlcsdm-json-tree-view" extension will be documented 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.3] - 2026-12-14
+
+### Changed
+
+- Upgrade dependencies
 
 ## [1.0.2] - 2026-10-26
 
